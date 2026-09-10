@@ -43,7 +43,14 @@ npm run typecheck   # TypeScript checks
 npm run lint        # lint the codebase
 ```
 
-## Stack
+## Chat assistant
+
+The site includes an on-site chatbot (bottom-right) that answers from local company knowledge.
+
+- No OpenAI / Anthropic / other LLM API account required
+- Uses open keyword matching over mock knowledge in `src/core`
+- UI still goes through `chatService`, so you can later swap in a self-hosted model (e.g. Ollama) without rewriting the widget
+
 
 - React 19 + TypeScript + Vite
 - Tailwind CSS v4

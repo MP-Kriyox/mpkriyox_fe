@@ -185,6 +185,60 @@
     );
     animation: shimmer 3.8s ease-in-out infinite;
   }
+
+  .chat-glass {
+    border: 1px solid color-mix(in oklab, white 40%, transparent);
+    background:
+      linear-gradient(
+        160deg,
+        color-mix(in oklab, white 10%, transparent),
+        color-mix(in oklab, white 3%, transparent) 55%,
+        color-mix(in oklab, var(--color-teal) 4%, transparent)
+      );
+    box-shadow:
+      0 20px 50px -30px color-mix(in oklab, var(--color-ink) 28%, transparent),
+      inset 0 1px 0 color-mix(in oklab, white 45%, transparent);
+    backdrop-filter: blur(34px) saturate(190%);
+    -webkit-backdrop-filter: blur(34px) saturate(190%);
+  }
+
+  .dark .chat-glass {
+    border-color: color-mix(in oklab, white 12%, transparent);
+    background:
+      linear-gradient(
+        160deg,
+        color-mix(in oklab, white 4%, transparent),
+        color-mix(in oklab, var(--color-ink) 8%, transparent) 50%,
+        color-mix(in oklab, var(--color-teal) 5%, transparent)
+      );
+    box-shadow:
+      0 20px 50px -28px color-mix(in oklab, black 35%, transparent),
+      inset 0 1px 0 color-mix(in oklab, white 14%, transparent);
+  }
+
+  .chat-glass-glow {
+    pointer-events: none;
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 11rem;
+    height: 11rem;
+    border-radius: 9999px;
+    background: color-mix(in oklab, var(--color-teal-bright) 18%, transparent);
+    filter: blur(48px);
+    opacity: 0.4;
+  }
+
+  .chat-glass-glow-secondary {
+    top: auto;
+    right: auto;
+    bottom: -15%;
+    left: -15%;
+    width: 12rem;
+    height: 12rem;
+    background: color-mix(in oklab, var(--color-teal) 12%, transparent);
+    opacity: 0.28;
+  }
 }
 
 @keyframes reveal-up {

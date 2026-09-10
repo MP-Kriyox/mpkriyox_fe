@@ -76,3 +76,26 @@ export interface ServiceResult<T> {
   data: T | null
   error: string | null
 }
+
+export type ChatRole = 'user' | 'assistant' | 'system'
+
+export interface ChatMessage {
+  id: string
+  role: ChatRole
+  content: string
+  createdAt: string
+}
+
+export interface ChatKnowledgeEntry {
+  id: string
+  title: string
+  keywords: string[]
+  answer: string
+  links?: Array<{ label: string; href: string }>
+}
+
+export interface ChatReply {
+  message: ChatMessage
+  matchedEntryId: string | null
+  suggestions: string[]
+}
