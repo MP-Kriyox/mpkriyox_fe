@@ -10,8 +10,8 @@ export interface HslColor {
   l: number
 }
 
-/** Default theme seed — original brand teal. */
-export const DEFAULT_THEME_COLOR: RgbColor = { r: 15, g: 143, b: 134 }
+/** Default theme seed — React Bits MoltenMetal color1. */
+export const DEFAULT_THEME_COLOR: RgbColor = { r: 82, g: 39, b: 255 }
 
 export function clampChannel(value: number): number {
   if (Number.isNaN(value)) return 0

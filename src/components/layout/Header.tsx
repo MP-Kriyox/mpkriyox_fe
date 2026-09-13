@@ -1,7 +1,6 @@
 import { useEffect, useId, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import { cn } from '@core/utils/format'
-import { AccentColorPicker } from '@/components/ui/AccentColorPicker'
 import { Button } from '@/components/ui/Button'
 
 const navItems = [
@@ -76,8 +75,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <AccentColorPicker />
-
           <Button
             to="/contact"
             size="sm"

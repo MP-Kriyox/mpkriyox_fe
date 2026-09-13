@@ -102,7 +102,7 @@ export function ChatWidget() {
                 className={cn(
                   'max-w-[92%] rounded-2xl px-3.5 py-2.5 text-sm leading-relaxed backdrop-blur-md',
                   message.role === 'user'
-                    ? 'ml-auto bg-teal/55 text-white shadow-[0_8px_24px_-12px_rgba(15,143,134,0.45)]'
+                    ? 'ml-auto bg-teal/55 text-white shadow-[0_8px_24px_-12px_rgba(82,39,255,0.45)]'
                     : 'mr-auto border border-white/20 bg-white/10 text-ink dark:border-white/10 dark:bg-white/5 dark:text-foam',
                 )}
               >
@@ -194,8 +194,8 @@ function MiniRobot() {
   return (
     <svg width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden>
       <rect x="14" y="20" width="36" height="28" rx="10" fill="currentColor" className="text-teal" />
-      <circle cx="26.5" cy="33" r="3" fill="#5EEAD4" />
-      <circle cx="37.5" cy="33" r="3" fill="#5EEAD4" />
+      <circle cx="26.5" cy="33" r="3" fill="#FF9FFC" />
+      <circle cx="37.5" cy="33" r="3" fill="#FF9FFC" />
       <rect x="29" y="10" width="6" height="10" rx="3" fill="currentColor" className="text-teal-bright" />
     </svg>
   )
@@ -213,18 +213,18 @@ function RobotIcon() {
     >
       <rect x="14" y="20" width="36" height="28" rx="10" fill="white" fillOpacity="0.95" />
       <rect x="20" y="26" width="24" height="14" rx="7" fill="#0B6F68" />
-      <circle cx="26.5" cy="33" r="3.2" fill="#5EEAD4" />
-      <circle cx="37.5" cy="33" r="3.2" fill="#5EEAD4" />
+      <circle cx="26.5" cy="33" r="3.2" fill="#FF9FFC" />
+      <circle cx="37.5" cy="33" r="3.2" fill="#FF9FFC" />
       <circle cx="26.5" cy="33" r="1.2" fill="#07111F" />
       <circle cx="37.5" cy="33" r="1.2" fill="#07111F" />
       <path
         d="M28 39.5c1.4 1.2 6.6 1.2 8 0"
-        stroke="#5EEAD4"
+        stroke="#FF9FFC"
         strokeWidth="1.8"
         strokeLinecap="round"
       />
       <rect x="29" y="10" width="6" height="10" rx="3" fill="white" fillOpacity="0.95" />
-      <circle cx="32" cy="9" r="3.2" fill="#5EEAD4" />
+      <circle cx="32" cy="9" r="3.2" fill="#FF9FFC" />
       <rect x="8" y="28" width="6" height="12" rx="3" fill="white" fillOpacity="0.9" />
       <rect x="50" y="28" width="6" height="12" rx="3" fill="white" fillOpacity="0.9" />
       <rect x="22" y="48" width="8" height="6" rx="3" fill="white" fillOpacity="0.9" />

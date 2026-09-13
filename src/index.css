@@ -12,28 +12,28 @@
   --color-mist: #eef2f6;
   --color-mist-deep: #dbe3ec;
   --color-foam: #f7f9fb;
-  --color-teal: #0f8f86;
-  --color-teal-bright: #14b8a6;
-  --color-teal-deep: #0b6f68;
+  --color-teal: #5227ff;
+  --color-teal-bright: #ff9ffc;
+  --color-teal-deep: #3b1ab8;
   --color-amber: #c9842c;
   --color-line: color-mix(in oklab, #94a3b8 35%, transparent);
   --color-line-strong: color-mix(in oklab, #64748b 55%, transparent);
 
   --shadow-soft: 0 18px 50px -28px rgb(7 17 31 / 0.45);
-  --shadow-glow: 0 0 0 1px color-mix(in oklab, #14b8a6 25%, transparent),
-    0 20px 60px -30px color-mix(in oklab, #0f8f86 55%, transparent);
+  --shadow-glow: 0 0 0 1px color-mix(in oklab, #ff9ffc 25%, transparent),
+    0 20px 60px -30px color-mix(in oklab, #5227ff 55%, transparent);
 }
 
 :root {
-  --surface-bg: color-mix(in oklab, white 78%, transparent);
-  --surface-border: color-mix(in oklab, #94a3b8 28%, transparent);
-  --shell-gradient-start: #f7f9fb;
-  --shell-gradient-end: #eef2f6;
-  --shell-glow-primary: color-mix(in oklab, #14b8a6 18%, transparent);
-  --shell-glow-secondary: color-mix(in oklab, #0f8f86 12%, transparent);
-  --grid-line: color-mix(in oklab, #64748b 14%, transparent);
-  --body-text: var(--color-ink);
-  --shimmer-color: color-mix(in oklab, #14b8a6 35%, transparent);
+  --surface-bg: color-mix(in oklab, #17122a 78%, transparent);
+  --surface-border: color-mix(in oklab, #f4f0ff 14%, transparent);
+  --shell-gradient-start: #05040a;
+  --shell-gradient-end: #0c0818;
+  --shell-glow-primary: color-mix(in oklab, #5227ff 28%, transparent);
+  --shell-glow-secondary: color-mix(in oklab, #ff9ffc 16%, transparent);
+  --grid-line: color-mix(in oklab, #f4f0ff 10%, transparent);
+  --body-text: #f4f0ff;
+  --shimmer-color: color-mix(in oklab, #ff9ffc 40%, transparent);
 }
 
 @layer base {

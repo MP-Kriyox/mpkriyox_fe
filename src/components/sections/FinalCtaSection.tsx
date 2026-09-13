@@ -11,7 +11,7 @@ export function FinalCtaSection() {
             aria-hidden
             style={{
               background:
-                'radial-gradient(ellipse 60% 80% at 100% 0%, rgba(20,184,166,0.28), transparent 55%), radial-gradient(ellipse 50% 60% at 0% 100%, rgba(15,143,134,0.22), transparent 50%)',
+                'radial-gradient(ellipse 60% 80% at 100% 0%, rgba(255,159,252,0.28), transparent 55%), radial-gradient(ellipse 50% 60% at 0% 100%, rgba(82,39,255,0.22), transparent 50%)',
             }}
           />
           <div className="relative max-w-2xl">
