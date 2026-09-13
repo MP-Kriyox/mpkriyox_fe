@@ -18,7 +18,7 @@ export default defineConfig({
         name: 'MP Kriyox Pvt Ltd',
         short_name: 'MP Kriyox',
         description:
-          'MP Kriyox builds in-house software systems and SaaS products for what comes next.',
+          'MP Kriyox builds custom business systems, full-stack products, AI/ML, SaaS, and operations support for what comes next.',
         theme_color: '#0A1628',
         background_color: '#070B12',
         display: 'standalone',

@@ -1,6 +1,6 @@
 # MP Kriyox Frontend
 
-Production website for **MP Kriyox Pvt Ltd** — a technology company focused on in-house software systems and SaaS products.
+Production website for **MP Kriyox Pvt Ltd** — custom business systems, full-stack engineering, AI/ML, SaaS, digital marketing, cloud support, and BPO.
 
 ## Prerequisites
 

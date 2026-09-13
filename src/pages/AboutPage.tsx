@@ -15,7 +15,7 @@ export function AboutPage() {
     <>
       <Seo
         title="About"
-        description="Learn about MP Kriyox Pvt Ltd — a technology company focused on in-house systems and SaaS products."
+        description="Learn about MP Kriyox Pvt Ltd — custom business systems, full-stack engineering, AI/ML, SaaS, and operations support."
         path="/about"
       />
       <section className="relative overflow-hidden pt-12 pb-8 sm:pt-16">
@@ -25,7 +25,7 @@ export function AboutPage() {
             About
           </p>
           <h1 className="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-            A technology company built around durable software craft.
+            One team — for your business, and for our own products.
           </h1>
         </Container>
       </section>

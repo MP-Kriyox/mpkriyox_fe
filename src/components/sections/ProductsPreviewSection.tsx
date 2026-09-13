@@ -16,7 +16,7 @@ export function ProductsPreviewSection() {
       id="products"
       eyebrow="Products / Coming soon"
       title="Products in motion."
-      description="Early product work across in-house systems and SaaS — shaped carefully before scale."
+      description="Early product work across Client Studio systems and our own SaaS — shaped carefully before scale."
       tone="muted"
     >
       {status === 'loading' || status === 'idle' ? (

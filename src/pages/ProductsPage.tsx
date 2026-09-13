@@ -15,7 +15,7 @@ export function ProductsPage() {
     <>
       <Seo
         title="Products"
-        description="Explore MP Kriyox products across in-house systems and SaaS — including work in development and coming soon."
+        description="Explore MP Kriyox products — Client Studio delivery and in-house SaaS work in development or coming soon."
         path="/products"
       />
       <section className="pt-12 pb-8 sm:pt-16">

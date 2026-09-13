@@ -13,49 +13,68 @@ export function HomePage() {
     <>
       <Seo
         title="MP Kriyox Pvt Ltd"
-        description="MP Kriyox builds in-house software systems and SaaS products. Building technology for what comes next."
+        description="MP Kriyox builds custom business systems, full-stack products, AI/ML, SaaS, and operations support — for clients and in-house."
         path="/"
       />
       <HeroSection />
       <WhatWeDoSection />
       <Section
-        eyebrow="In-house systems"
-        title="Systems that encode how work really happens."
-        description="Internal platforms should feel like infrastructure — reliable, role-aware, and shaped by operational reality rather than generic templates."
+        eyebrow="Custom business systems"
+        title="Systems that run your actual operations."
+        description="Software built as lasting infrastructure — from the first line of code to every customer, one team end to end. For client businesses, and for our own."
       >
         <div className="surface grid gap-6 rounded-2xl p-6 sm:p-8 lg:grid-cols-2">
           <div>
             <h3 className="font-display text-xl font-semibold">
-              Operational clarity
+              Built around how work happens
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-ink/65 dark:text-foam/65">
-              We design in-house software around ownership, workflow, and the
-              decisions teams make every day — so the system becomes a source of
-              truth instead of another place to check.
+              We design internal systems your team actually runs on — shaped by
+              real operating processes, not generic templates.
             </p>
           </div>
           <div>
             <h3 className="font-display text-xl font-semibold">
-              Built to evolve
+              Yours to own
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-ink/65 dark:text-foam/65">
-              Module boundaries, typed contracts, and service layers keep
-              internal systems adaptable as processes and teams change.
+              Lasting infrastructure with clear ownership — software that stays
+              coherent after launch, not a demo that ages poorly.
             </p>
           </div>
         </div>
       </Section>
       <Section
-        eyebrow="SaaS products"
-        title="Products with foundations ready for growth."
-        description="SaaS work at MP Kriyox emphasizes tenancy thinking, focused UX, and API contracts that can support web today and mobile later."
+        eyebrow="AI · Data Science · ML"
+        title="The right tool, not the expensive one."
+        description="Math that works on your latest models. Agents that observe, decide, and act inside your systems. Predictive analytics and forecasting without enterprise sticker shock."
         tone="muted"
       >
         <ul className="grid gap-3 sm:grid-cols-3">
           {[
-            'Multi-tenant architecture thinking',
-            'Clear product surfaces',
-            'API-first client readiness',
+            'Traditional ML where it fits',
+            'AI where it earns its place',
+            'Forecasting without enterprise tax',
+          ].map((item) => (
+            <li
+              key={item}
+              className="surface rounded-2xl px-5 py-6 text-sm font-medium"
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
+      </Section>
+      <Section
+        eyebrow="SaaS products"
+        title="Engineered for growth from day one."
+        description="Multi-tenant and API-first. Billing, onboarding, and analytics built from the beginning — not bolted on later."
+      >
+        <ul className="grid gap-3 sm:grid-cols-3">
+          {[
+            'Multi-tenant from day one',
+            'API-first contracts',
+            'Billing & analytics built in early',
           ].map((item) => (
             <li
               key={item}

@@ -19,11 +19,12 @@ export function FinalCtaSection() {
               Next step
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-              Have a system or product worth building carefully?
+              Need systems that run your real operations?
             </h2>
             <p className="mt-4 text-base leading-relaxed text-foam/65 sm:text-lg">
-              Tell us what you are building. We will respond with clarity on
-              fit, approach, and next steps.
+              Tell us what you are building or running. We will respond with
+              clarity on fit — Client Studio or in-house craft, and the right
+              tools for the job.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button to="/contact" size="lg">

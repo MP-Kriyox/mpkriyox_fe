@@ -18,7 +18,7 @@ export function CapabilitiesPage() {
     <>
       <Seo
         title="Capabilities"
-        description="MP Kriyox capabilities across in-house systems, SaaS products, platform engineering, and modern web applications."
+        description="MP Kriyox capabilities across custom business systems, full-stack engineering, AI/ML, SaaS, digital marketing, cloud support, and BPO."
         path="/capabilities"
       />
       <section className="pt-12 pb-8 sm:pt-16">
@@ -27,12 +27,12 @@ export function CapabilitiesPage() {
             Capabilities / Services
           </p>
           <h1 className="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-            Technology capabilities for serious product work.
+            Capabilities for real operations — and real products.
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/65 sm:text-lg dark:text-foam/65">
-            We help organizations design and build systems with clear
-            architecture, usable interfaces, and foundations that can extend to
-            future platforms.
+            Client Studio or in-house: we build and run systems end to end.
+            Traditional ML where it fits, AI where it earns its place, and
+            support answered by people — not ticket queues.
           </p>
         </Container>
       </section>

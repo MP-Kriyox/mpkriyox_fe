@@ -22,10 +22,10 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
     title: 'Greeting',
     keywords: ['hi', 'hello', 'hey', 'good morning', 'good evening', 'namaste'],
     answer:
-      `Hello — I’m the MP Kriyox assistant. I can help with who we are, what we build, our products, capabilities, and how to get in touch.\n\nAsk me something like “What do you build?” or “How can I contact you?”`,
+      `Hello — I’m the MP Kriyox assistant. I can help with who we are, Client Studio vs in-house work, capabilities (systems, full-stack, AI/ML, SaaS, marketing, cloud, BPO), products, and contact.\n\nTry “What do you build?” or “Tell me about AI and forecasting.”`,
     links: [
       { label: 'About', href: '/about' },
-      { label: 'Products', href: '/products' },
+      { label: 'Capabilities', href: '/capabilities' },
     ],
   },
   {
@@ -55,14 +55,34 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
       'build',
       'focus',
       'work',
+      'client studio',
+      'in-house',
     ],
-    answer: `${companyInfo.shortName} focuses on:\n${companyInfo.focusAreas
+    answer: `${companyInfo.shortName} works in two modes:\n• Client Studio — we build and run for you\n• In-House — the same craft on our own products\n\nFocus areas:\n${companyInfo.focusAreas
       .map((area) => `• ${area}`)
       .join('\n')}\n\nTagline: ${companyInfo.tagline}`,
     links: [
       { label: 'Capabilities', href: '/capabilities' },
       { label: 'Contact', href: '/contact' },
     ],
+  },
+  {
+    id: 'kb-ai',
+    title: 'AI & ML',
+    keywords: [
+      'ai',
+      'ml',
+      'machine learning',
+      'forecast',
+      'forecasting',
+      'data science',
+      'predictive',
+      'agent',
+      'agents',
+    ],
+    answer:
+      'We deliver AI, data science, and ML forecasting that fits: math on your latest models; agents that observe, decide, and act inside your systems; predictive analytics without enterprise sticker shock. Traditional ML where it fits. AI where it is needed. You pay for the right tool — not the expensive one.',
+    links: [{ label: 'AI / ML capability', href: '/capabilities#ai-data-science-ml' }],
   },
   {
     id: 'kb-products',
@@ -73,11 +93,10 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
       'saas',
       'nexus',
       'signaldesk',
-      'forgekit',
       'coming soon',
       'roadmap',
     ],
-    answer: `Here are our current product efforts:\n${productBlurb}\n\nStatus is shown transparently — several items are in development or coming soon.`,
+    answer: `Here are our current product efforts:\n${productBlurb}\n\nStatus is shown transparently — work may be in development or coming soon.`,
     links: [{ label: 'Browse products', href: '/products' }],
   },
   {
@@ -86,13 +105,16 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
     keywords: [
       'capability',
       'capabilities',
-      'in-house',
-      'platform',
+      'custom',
+      'full-stack',
+      'mobile',
+      'cloud',
+      'bpo',
+      'marketing',
+      'support',
       'engineering',
-      'web',
-      'api',
     ],
-    answer: `Our technology capabilities:\n${capabilityBlurb}`,
+    answer: `Our capabilities:\n${capabilityBlurb}`,
     links: [{ label: 'Capabilities page', href: '/capabilities' }],
   },
   {
@@ -103,7 +125,6 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
       'email',
       'reach',
       'talk',
-      'hello',
       'support',
       'get in touch',
       'phone',
@@ -132,15 +153,15 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
   {
     id: 'kb-chatbot',
     title: 'About this assistant',
-    keywords: ['bot', 'chatbot', 'assistant', 'ai', 'llm', 'model', 'openai'],
+    keywords: ['bot', 'chatbot', 'assistant', 'llm', 'model', 'openai'],
     answer:
-      'This assistant runs fully on-site with open, local matching against MP Kriyox knowledge — no LLM API account or paid cloud model is required. For richer generative answers later, you can optionally plug in a self-hosted model (for example Ollama) without changing the chat UI.',
+      'This assistant runs fully on-site with open, local matching against MP Kriyox knowledge — no LLM API account or paid cloud model is required.',
   },
 ]
 
 export const chatSuggestions = [
   'What does MP Kriyox do?',
-  'Tell me about your products',
+  'Tell me about AI and forecasting',
   'What are your capabilities?',
   'How can I contact you?',
 ]

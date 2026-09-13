@@ -15,16 +15,16 @@ export function HeroSection() {
               MP Kriyox Pvt Ltd
             </p>
             <h1 className="reveal reveal-delay-1 mt-4 font-display text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl lg:text-[3.5rem]">
-              Building Technology for What Comes Next.
+              Technology Innovation for What Comes Next.
             </h1>
             <p className="reveal reveal-delay-2 mt-5 max-w-xl text-base leading-relaxed text-ink/65 sm:text-lg dark:text-foam/65">
-              We design and build in-house software systems and SaaS products —
-              durable foundations, clear interfaces, and architecture ready for
-              what comes next.
+              Custom business systems, full-stack products, AI and forecasting,
+              SaaS, and operations support — built and run by one team, for
+              clients and for our own products.
             </p>
             <div className="reveal reveal-delay-3 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button to="/products" size="lg">
-                Explore products
+              <Button to="/capabilities" size="lg">
+                Explore capabilities
               </Button>
               <Button to="/contact" variant="secondary" size="lg">
                 Start a conversation
@@ -39,22 +39,22 @@ export function HeroSection() {
               <div className="relative space-y-4">
                 <div className="flex items-center justify-between">
                   <p className="text-xs font-semibold tracking-[0.16em] text-teal uppercase">
-                    System layer
+                    How we work
                   </p>
                   <span className="h-2 w-2 animate-[pulse-soft_2.4s_ease-in-out_infinite] rounded-full bg-teal-bright" />
                 </div>
                 <div className="rounded-2xl border border-line/80 bg-ink p-4 text-foam dark:bg-black/35">
                   <p className="font-display text-lg font-semibold">
-                    Product architecture
+                    One team, end to end
                   </p>
                   <p className="mt-2 text-sm text-foam/65">
-                    UI → Hooks → Services → API
+                    Plan → Design → Develop → Deploy
                   </p>
-                  <div className="mt-4 grid grid-cols-3 gap-2">
-                    {['Types', 'Validation', 'Contracts'].map((item) => (
+                  <div className="mt-4 grid grid-cols-4 gap-2">
+                    {['Plan', 'Design', 'Develop', 'Deploy'].map((item) => (
                       <div
                         key={item}
-                        className="rounded-xl border border-white/10 bg-white/5 px-2 py-3 text-center text-[11px] font-medium tracking-wide uppercase"
+                        className="rounded-xl border border-white/10 bg-white/5 px-1.5 py-3 text-center text-[10px] font-medium tracking-wide uppercase sm:text-[11px]"
                       >
                         {item}
                       </div>
@@ -64,18 +64,18 @@ export function HeroSection() {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-2xl border border-line/70 bg-white/60 p-4 dark:bg-white/5">
                     <p className="text-xs text-ink/50 dark:text-foam/50">
-                      Focus
+                      Mode
                     </p>
                     <p className="mt-1 font-display text-base font-semibold">
-                      In-house systems
+                      Client Studio
                     </p>
                   </div>
                   <div className="rounded-2xl border border-line/70 bg-white/60 p-4 dark:bg-white/5">
                     <p className="text-xs text-ink/50 dark:text-foam/50">
-                      Focus
+                      Mode
                     </p>
                     <p className="mt-1 font-display text-base font-semibold">
-                      SaaS products
+                      In-House
                     </p>
                   </div>
                 </div>

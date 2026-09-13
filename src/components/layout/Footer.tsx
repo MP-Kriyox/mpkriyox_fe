@@ -26,7 +26,7 @@ export function Footer() {
           </p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-foam/65">
             {company?.tagline ??
-              'Building Technology for What Comes Next.'}
+              'Technology Innovation for What Comes Next.'}
           </p>
           <p className="mt-5 text-sm text-foam/55">
             {company?.email ?? 'hello@mpkriyox.com'}

@@ -13,7 +13,7 @@ export function ContactPage() {
     <>
       <Seo
         title="Contact"
-        description="Contact MP Kriyox Pvt Ltd about in-house systems, SaaS products, or partnership conversations."
+        description="Contact MP Kriyox Pvt Ltd about custom systems, full-stack build, AI/ML, SaaS, cloud support, or operations."
         path="/contact"
       />
       <section className="pt-12 pb-20 sm:pt-16">
