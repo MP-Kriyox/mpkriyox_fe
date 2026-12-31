@@ -8,6 +8,26 @@ import { useContactForm } from '@/hooks/useContactForm'
 export function ContactPage() {
   const { data: company } = useCompanyInfo()
   const form = useContactForm()
+  const contacts = [
+    {
+      name: company?.legalName ?? 'MP Kriyox Pvt Ltd',
+      email: company?.email ?? 'mpkriyox@zohomail.in',
+      location: company?.locationLabel ?? 'India',
+    },
+    {
+      name: 'Mouli Seeram',
+      title: 'Co-Founder',
+      email: 'seeram.mouli@zohomail.in',
+      location: 'India',
+    },
+    {
+      name: 'Prasanth Gubbala',
+      title: 'Co-Founder',
+      email: 'durgaprasanthgubbala@gmail.com',
+      phone: '+1 5202449392',
+      location: 'USA',
+    },
+  ]
 
   return (
     <>
@@ -32,16 +52,33 @@ export function ContactPage() {
                 to a live API later.
               </p>
 
-              <div className="surface mt-8 space-y-3 rounded-2xl p-6 text-sm">
-                <p className="font-semibold">
-                  {company?.legalName ?? 'MP Kriyox Pvt Ltd'}
-                </p>
-                <p className="text-ink/65 dark:text-foam/65">
-                  {company?.email ?? 'hello@mpkriyox.com'}
-                </p>
-                <p className="text-ink/65 dark:text-foam/65">
-                  {company?.locationLabel ?? 'India'}
-                </p>
+              <div className="mt-8 space-y-4">
+                {contacts.map(({ name, title, email, phone, location }) => (
+                  <div
+                    key={email}
+                    className="surface space-y-3 rounded-2xl p-6 text-sm text-ink/65 dark:text-foam/65"
+                  >
+                    <div>
+                      <h2 className="font-semibold text-ink dark:text-foam">{name}</h2>
+                      {title && <p className="mt-1 text-sm text-teal">{title}</p>}
+                    </div>
+                    <a
+                      className="block wrap-anywhere hover:text-teal hover:underline"
+                      href={`mailto:${email}`}
+                    >
+                      {email}
+                    </a>
+                    {phone && (
+                      <a
+                        className="block hover:text-teal hover:underline"
+                        href={`tel:${phone.replaceAll(' ', '')}`}
+                      >
+                        {phone}
+                      </a>
+                    )}
+                    <p>{location}</p>
+                  </div>
+                ))}
               </div>
             </div>
 

@@ -24,7 +24,7 @@ export const companyInfo: CompanyInfo = {
     'Digital marketing with budget accountability',
     'Cloud support',
   ],
-  email: 'hello@mpkriyox.com',
+  email: 'mpkriyox@zohomail.in',
   locationLabel: 'India',
 }
 

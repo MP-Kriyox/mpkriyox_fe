@@ -29,7 +29,7 @@ export function Footer() {
               'Technology Innovation for What Comes Next.'}
           </p>
           <p className="mt-5 text-sm text-ink/55">
-            {company?.email ?? 'hello@mpkriyox.com'}
+            {company?.email ?? 'mpkriyox@zohomail.in'}
           </p>
         </div>
 
