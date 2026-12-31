@@ -6,34 +6,20 @@
   --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
 
-  --color-ink: #07111f;
+  --color-ink: #202c34;
   --color-ink-soft: #0d1b2e;
   --color-slate-panel: #122033;
-  --color-mist: #eef2f6;
+  --color-mist: #faf8f2;
   --color-mist-deep: #dbe3ec;
-  --color-foam: #f7f9fb;
-  --color-teal: #5227ff;
-  --color-teal-bright: #ff9ffc;
-  --color-teal-deep: #3b1ab8;
+  --color-foam: #ffffff;
+  --color-teal: #11665f;
+  --color-teal-bright: #12766c;
+  --color-teal-deep: #094f49;
   --color-amber: #c9842c;
   --color-line: color-mix(in oklab, #94a3b8 35%, transparent);
   --color-line-strong: color-mix(in oklab, #64748b 55%, transparent);
 
-  --shadow-soft: 0 18px 50px -28px rgb(7 17 31 / 0.45);
-  --shadow-glow: 0 0 0 1px color-mix(in oklab, #ff9ffc 25%, transparent),
-    0 20px 60px -30px color-mix(in oklab, #5227ff 55%, transparent);
-}
-
-:root {
-  --surface-bg: color-mix(in oklab, #17122a 78%, transparent);
-  --surface-border: color-mix(in oklab, #f4f0ff 14%, transparent);
-  --shell-gradient-start: #05040a;
-  --shell-gradient-end: #0c0818;
-  --shell-glow-primary: color-mix(in oklab, #5227ff 28%, transparent);
-  --shell-glow-secondary: color-mix(in oklab, #ff9ffc 16%, transparent);
-  --grid-line: color-mix(in oklab, #f4f0ff 10%, transparent);
-  --body-text: #f4f0ff;
-  --shimmer-color: color-mix(in oklab, #ff9ffc 40%, transparent);
+  --shadow-soft: 0 4px 16px rgb(30 40 45 / 0.06);
 }
 
 @layer base {
@@ -66,19 +52,13 @@
     min-width: 320px;
     font-family: var(--font-sans);
     background: var(--color-foam);
-    color: var(--body-text);
+    color: var(--color-ink);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     overflow-x: hidden;
     transition:
       background-color 180ms ease,
       color 180ms ease;
-  }
-
-  .dark body,
-  html.dark body {
-    background: var(--color-ink);
-    color: var(--color-foam);
   }
 
   ::selection {
@@ -103,182 +83,13 @@
 }
 
 @layer components {
-  .site-shell {
-    position: relative;
-    isolation: isolate;
-    min-height: 100dvh;
-  }
-
-  .site-shell::before {
-    content: '';
-    pointer-events: none;
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    background:
-      radial-gradient(ellipse 80% 50% at 10% -10%, var(--shell-glow-primary), transparent 55%),
-      radial-gradient(ellipse 60% 40% at 100% 0%, var(--shell-glow-secondary), transparent 50%),
-      linear-gradient(
-        180deg,
-        var(--shell-gradient-start) 0%,
-        var(--shell-gradient-end) 100%
-      );
-    transition: background 180ms ease;
-  }
-
-  .grid-overlay {
-    background-image:
-      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-    background-size: 56px 56px;
-    mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black, transparent 75%);
-  }
-
-  .surface {
-    background: var(--surface-bg);
-    border: 1px solid var(--surface-border);
-    backdrop-filter: blur(10px);
-    transition:
-      background-color 180ms ease,
-      border-color 180ms ease;
-  }
-
-  .text-balance {
-    text-wrap: balance;
-  }
-
-  .reveal {
-    animation: reveal-up 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  .reveal-delay-1 {
-    animation-delay: 90ms;
-  }
-
-  .reveal-delay-2 {
-    animation-delay: 160ms;
-  }
-
-  .reveal-delay-3 {
-    animation-delay: 240ms;
-  }
-
-  .float-slow {
-    animation: float-y 7s ease-in-out infinite;
-  }
-
-  .shimmer-line {
-    position: relative;
-    overflow: hidden;
-  }
-
-  .shimmer-line::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    transform: translateX(-120%);
-    background: linear-gradient(
-      90deg,
-      transparent,
-      var(--shimmer-color),
-      transparent
-    );
-    animation: shimmer 3.8s ease-in-out infinite;
+  .surface,
+  .chat-glass {
+    background: white;
+    border: 1px solid var(--color-line);
   }
 
   .chat-glass {
-    border: 1px solid color-mix(in oklab, white 40%, transparent);
-    background:
-      linear-gradient(
-        160deg,
-        color-mix(in oklab, white 10%, transparent),
-        color-mix(in oklab, white 3%, transparent) 55%,
-        color-mix(in oklab, var(--color-teal) 4%, transparent)
-      );
-    box-shadow:
-      0 20px 50px -30px color-mix(in oklab, var(--color-ink) 28%, transparent),
-      inset 0 1px 0 color-mix(in oklab, white 45%, transparent);
-    backdrop-filter: blur(34px) saturate(190%);
-    -webkit-backdrop-filter: blur(34px) saturate(190%);
-  }
-
-  .dark .chat-glass {
-    border-color: color-mix(in oklab, white 12%, transparent);
-    background:
-      linear-gradient(
-        160deg,
-        color-mix(in oklab, white 4%, transparent),
-        color-mix(in oklab, var(--color-ink) 8%, transparent) 50%,
-        color-mix(in oklab, var(--color-teal) 5%, transparent)
-      );
-    box-shadow:
-      0 20px 50px -28px color-mix(in oklab, black 35%, transparent),
-      inset 0 1px 0 color-mix(in oklab, white 14%, transparent);
-  }
-
-  .chat-glass-glow {
-    pointer-events: none;
-    position: absolute;
-    top: -20%;
-    right: -10%;
-    width: 11rem;
-    height: 11rem;
-    border-radius: 9999px;
-    background: color-mix(in oklab, var(--color-teal-bright) 18%, transparent);
-    filter: blur(48px);
-    opacity: 0.4;
-  }
-
-  .chat-glass-glow-secondary {
-    top: auto;
-    right: auto;
-    bottom: -15%;
-    left: -15%;
-    width: 12rem;
-    height: 12rem;
-    background: color-mix(in oklab, var(--color-teal) 12%, transparent);
-    opacity: 0.28;
-  }
-}
-
-@keyframes reveal-up {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes float-y {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@keyframes shimmer {
-  0%,
-  20% {
-    transform: translateX(-120%);
-  }
-  55%,
-  100% {
-    transform: translateX(120%);
-  }
-}
-
-@keyframes pulse-soft {
-  0%,
-  100% {
-    opacity: 0.55;
-  }
-  50% {
-    opacity: 1;
+    box-shadow: 0 10px 32px rgb(30 40 45 / 0.12);
   }
 }

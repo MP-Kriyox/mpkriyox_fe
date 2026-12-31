@@ -31,21 +31,21 @@ export function Header() {
   }, [open])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line/70 bg-foam/80 backdrop-blur-xl dark:bg-ink/75">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-white dark:bg-ink/75">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:h-[4.25rem] sm:px-6 lg:px-8">
         <NavLink
           to="/"
           className="group flex min-w-0 items-center gap-3"
           aria-label="MP Kriyox home"
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-ink text-sm font-bold tracking-tight text-teal-bright dark:bg-slate-panel">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal text-sm font-bold tracking-tight text-white dark:bg-slate-panel">
             MP
           </span>
           <span className="min-w-0">
             <span className="block truncate font-display text-base font-semibold tracking-tight sm:text-lg">
               MP Kriyox
             </span>
-            <span className="hidden text-[11px] tracking-[0.14em] text-ink/45 uppercase sm:block dark:text-foam/45">
+            <span className="hidden text-[11px] tracking-[0.14em] text-ink/65 uppercase sm:block dark:text-foam/45">
               Pvt Ltd
             </span>
           </span>

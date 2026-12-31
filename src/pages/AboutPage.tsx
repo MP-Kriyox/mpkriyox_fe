@@ -19,7 +19,6 @@ export function AboutPage() {
         path="/about"
       />
       <section className="relative overflow-hidden pt-12 pb-8 sm:pt-16">
-        <div className="pointer-events-none absolute inset-0 grid-overlay opacity-50" />
         <Container className="relative">
           <p className="text-xs font-semibold tracking-[0.18em] text-teal uppercase">
             About

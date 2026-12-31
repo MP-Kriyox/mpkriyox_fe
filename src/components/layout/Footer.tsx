@@ -18,23 +18,23 @@ export function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-line/70 bg-ink text-foam">
+    <footer className="border-t border-line/70 bg-mist text-ink">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
           <p className="font-display text-2xl font-semibold tracking-tight">
             {company?.shortName ?? 'MP Kriyox'}
           </p>
-          <p className="mt-3 max-w-sm text-sm leading-relaxed text-foam/65">
+          <p className="mt-3 max-w-sm text-sm leading-relaxed text-ink/65">
             {company?.tagline ??
               'Technology Innovation for What Comes Next.'}
           </p>
-          <p className="mt-5 text-sm text-foam/55">
+          <p className="mt-5 text-sm text-ink/55">
             {company?.email ?? 'hello@mpkriyox.com'}
           </p>
         </div>
 
         <div>
-          <p className="text-xs font-semibold tracking-[0.16em] text-teal-bright uppercase">
+          <p className="text-xs font-semibold tracking-[0.16em] text-teal uppercase">
             Explore
           </p>
           <ul className="mt-4 space-y-2">
@@ -42,7 +42,7 @@ export function Footer() {
               <li key={item.to}>
                 <Link
                   to={item.to}
-                  className="text-sm text-foam/70 transition hover:text-teal-bright"
+                  className="text-sm text-ink/70 transition hover:text-teal"
                 >
                   {item.label}
                 </Link>
@@ -52,7 +52,7 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs font-semibold tracking-[0.16em] text-teal-bright uppercase">
+          <p className="text-xs font-semibold tracking-[0.16em] text-teal uppercase">
             Legal
           </p>
           <ul className="mt-4 space-y-2">
@@ -60,7 +60,7 @@ export function Footer() {
               <li key={item.to}>
                 <Link
                   to={item.to}
-                  className="text-sm text-foam/70 transition hover:text-teal-bright"
+                  className="text-sm text-ink/70 transition hover:text-teal"
                 >
                   {item.label}
                 </Link>
@@ -70,8 +70,8 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/10">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-foam/45 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+      <div className="border-t border-line">
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-ink/65 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <p>
             © {year} {company?.legalName ?? 'MP Kriyox Pvt Ltd'}. All rights
             reserved.

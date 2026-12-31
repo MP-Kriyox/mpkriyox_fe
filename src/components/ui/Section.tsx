@@ -25,7 +25,7 @@ export function Section({
       id={id}
       className={cn(
         'relative py-16 sm:py-20 lg:py-24',
-        tone === 'muted' && 'bg-black/[0.02] dark:bg-white/[0.02]',
+        tone === 'muted' && 'bg-mist dark:bg-white/[0.02]',
         className,
       )}
     >

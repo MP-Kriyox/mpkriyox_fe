@@ -28,7 +28,7 @@ export function PrivacyPage() {
           },
           {
             heading: 'Cookies and local storage',
-            body: 'This site may store a site-theme color preference (RGB values) in local storage so your selected theme can be restored on later visits. Choosing a darker color applies a dark layout; a lighter color applies a light layout. If a progressive web app service worker is active, it may cache static assets for performance. We do not use advertising trackers on this marketing site.',
+            body: 'If a progressive web app service worker is active, it may cache static assets for performance. We do not use advertising trackers on this marketing site.',
           },
           {
             heading: 'Data retention',
