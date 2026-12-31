@@ -30,7 +30,7 @@ function scoreEntry(question: string, keywords: string[]): number {
 }
 
 function fallbackAnswer(): string {
-  return `I don’t have an exact match for that yet. I can help with:\n• Who MP Kriyox is\n• Products and status\n• Capabilities / services\n• Contact details\n\nOr visit the Contact page and write to hello@mpkriyox.com.`
+  return `I don’t have an exact match for that yet. I can help with:\n• Who MP Kriyox is\n• Products and status\n• Capabilities / services\n• Contact details\n\nOr visit the Contact page and write to mpkriyox@zohomail.in.`
 }
 
 /**

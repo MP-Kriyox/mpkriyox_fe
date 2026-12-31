@@ -40,7 +40,7 @@ export function PrivacyPage() {
           },
           {
             heading: 'Contact',
-            body: 'For privacy questions, email hello@mpkriyox.com.',
+            body: 'For privacy questions, email mpkriyox@zohomail.in.',
           },
         ]}
       />
@@ -90,7 +90,7 @@ export function TermsPage() {
           },
           {
             heading: 'Contact',
-            body: 'Questions about these terms can be sent to hello@mpkriyox.com.',
+            body: 'Questions about these terms can be sent to mpkriyox@zohomail.in.',
           },
         ]}
       />
