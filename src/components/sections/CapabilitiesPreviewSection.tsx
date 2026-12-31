@@ -15,7 +15,7 @@ export function CapabilitiesPreviewSection() {
       id="capabilities"
       eyebrow="Technology capabilities"
       title="Capabilities that compound."
-      description="Custom systems, full-stack delivery, AI/ML, SaaS, marketing, cloud support, and BPO — the right tool for the job."
+      description="Custom systems, full-stack delivery, AI/ML, SaaS, marketing, and cloud support — the right tool for the job."
     >
       {status === 'loading' || status === 'idle' ? (
         <LoadingState label="Loading capabilities…" />

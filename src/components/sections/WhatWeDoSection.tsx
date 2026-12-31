@@ -42,9 +42,9 @@ const pillars = [
       'Every rupee traced to a valid result — budget accountability beyond empty impressions.',
   },
   {
-    title: 'Cloud Support & BPO',
+    title: 'Cloud Support',
     description:
-      'Cloud sized to your load, answered by real people. Back-office work run on the software we build — automate first, then staff.',
+      'We size cloud infrastructure to your workload, monitor it, and respond when issues arise.',
   },
 ]
 

@@ -1,6 +1,6 @@
 # MP Kriyox Frontend
 
-Production website for **MP Kriyox Pvt Ltd** — custom business systems, full-stack engineering, AI/ML, SaaS, digital marketing, cloud support, and BPO.
+Production website for **MP Kriyox Pvt Ltd** — custom business systems, full-stack engineering, AI/ML, SaaS, digital marketing, and cloud support.
 
 ## Prerequisites
 

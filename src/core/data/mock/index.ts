@@ -23,7 +23,6 @@ export const companyInfo: CompanyInfo = {
     'SaaS products',
     'Digital marketing with budget accountability',
     'Cloud support',
-    'BPO & back office on the software we build',
   ],
   email: 'hello@mpkriyox.com',
   locationLabel: 'India',
@@ -200,22 +199,6 @@ export const capabilities: Capability[] = [
       'Pipelines, backups, and patches handled before you notice',
     ],
     relatedProductSlugs: [],
-  },
-  {
-    id: 'cap-bpo',
-    slug: 'bpo-back-office',
-    name: 'BPO & Back Office',
-    summary:
-      'Support and process work run on the software we build — automate first, then staff.',
-    description:
-      'Customer support, data operations, and process work — run on the software we build. We automate the routine before we staff it, so your operations get cheaper as they scale. Your software stays deployed and watched around the clock.',
-    outcomes: [
-      'Operations run on software we build and understand',
-      'Automate routine work before adding headcount',
-      'Support and data ops that scale without linear cost',
-      'Around-the-clock watch with human escalation',
-    ],
-    relatedProductSlugs: ['nexus-ops'],
   },
 ]
 

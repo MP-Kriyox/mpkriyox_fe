@@ -22,7 +22,7 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
     title: 'Greeting',
     keywords: ['hi', 'hello', 'hey', 'good morning', 'good evening', 'namaste'],
     answer:
-      `Hello — I’m the MP Kriyox assistant. I can help with who we are, Client Studio vs in-house work, capabilities (systems, full-stack, AI/ML, SaaS, marketing, cloud, BPO), products, and contact.\n\nTry “What do you build?” or “Tell me about AI and forecasting.”`,
+      `Hello — I’m the MP Kriyox assistant. I can help with who we are, Client Studio vs in-house work, capabilities (systems, full-stack, AI/ML, SaaS, marketing, cloud), products, and contact.\n\nTry “What do you build?” or “Tell me about AI and forecasting.”`,
     links: [
       { label: 'About', href: '/about' },
       { label: 'Capabilities', href: '/capabilities' },
@@ -109,7 +109,6 @@ export const chatKnowledge: ChatKnowledgeEntry[] = [
       'full-stack',
       'mobile',
       'cloud',
-      'bpo',
       'marketing',
       'support',
       'engineering',

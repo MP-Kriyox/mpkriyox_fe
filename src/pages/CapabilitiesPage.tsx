@@ -18,7 +18,7 @@ export function CapabilitiesPage() {
     <>
       <Seo
         title="Capabilities"
-        description="MP Kriyox capabilities across custom business systems, full-stack engineering, AI/ML, SaaS, digital marketing, cloud support, and BPO."
+        description="MP Kriyox capabilities across custom business systems, full-stack engineering, AI/ML, SaaS, digital marketing, and cloud support."
         path="/capabilities"
       />
       <section className="pt-12 pb-8 sm:pt-16">
