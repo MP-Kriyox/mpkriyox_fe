@@ -10,7 +10,7 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-teal text-white shadow-[var(--shadow-glow)] hover:bg-teal-deep active:translate-y-px',
+    'bg-teal text-white hover:bg-teal-deep active:translate-y-px',
   secondary:
     'surface text-ink dark:text-foam hover:border-teal/40 hover:text-teal-deep dark:hover:text-teal-bright',
   ghost:

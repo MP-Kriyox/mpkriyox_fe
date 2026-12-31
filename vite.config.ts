@@ -19,8 +19,8 @@ export default defineConfig({
         short_name: 'MP Kriyox',
         description:
           'MP Kriyox builds custom business systems, full-stack products, AI/ML, SaaS, and operations support for what comes next.',
-        theme_color: '#0A1628',
-        background_color: '#070B12',
+        theme_color: '#ffffff',
+        background_color: '#ffffff',
         display: 'standalone',
         start_url: '/',
         icons: [

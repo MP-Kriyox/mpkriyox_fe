@@ -9,32 +9,7 @@
       name="description"
       content="MP Kriyox Pvt Ltd builds custom business systems, full-stack products, AI/ML, SaaS, and operations support. Technology for what comes next."
     />
-    <meta name="theme-color" content="#0F8F86" />
-    <script>
-      (function () {
-        try {
-          var raw = localStorage.getItem('mpkriyox-accent-rgb')
-          if (!raw) {
-            document.documentElement.classList.remove('dark')
-            document.documentElement.style.colorScheme = 'light'
-            return
-          }
-          var color = JSON.parse(raw)
-          var r = Math.min(255, Math.max(0, Math.round(Number(color.r) || 0)))
-          var g = Math.min(255, Math.max(0, Math.round(Number(color.g) || 0)))
-          var b = Math.min(255, Math.max(0, Math.round(Number(color.b) || 0)))
-          function channel(v) {
-            v = v / 255
-            return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)
-          }
-          var lum = 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b)
-          var isDark = lum < 0.42
-          document.documentElement.classList.toggle('dark', isDark)
-          document.documentElement.dataset.theme = isDark ? 'dark' : 'light'
-          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light'
-        } catch (_) {}
-      })()
-    </script>
+    <meta name="theme-color" content="#ffffff" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="MP Kriyox Pvt Ltd" />
     <meta property="og:title" content="MP Kriyox Pvt Ltd" />
